@@ -1,6 +1,6 @@
-# Panderos para Android
+# Rondia
 
-Aquí se publican los instaladores (APK) de la app Panderos, de Jysam.
+Aquí se publican los instaladores (APK) de la app Rondia para Android, de Jysam.
 
 - Descarga siempre la última versión, en [Releases](../../releases/latest).
 - Instálala encima de la anterior: no la desinstales. Tu sesión y tus datos se conservan.
